@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Blocker Extension Installed</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background-color: #ffffff;
+            color: #000000;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: flex-start;
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            width: 100%;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+            color: #000000;
+        }
+
+        .instruction {
+            font-size: 1.5rem;
+            line-height: 1.4;
+            margin-top: 40px;
+            margin-bottom: 30px;
+            margin-left: 100px;
+            margin-right: 100px;
+            color: #000000;
+        }
+
+        .screenshot-container {
+            display: flex;
+            justify-content: center;
+            margin-top: 30px;
+        }
+
+        .screenshot {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2rem;
+            }
+
+            .instruction {
+                font-size: 1rem;
+            }
+
+            body {
+                padding: 20px 15px;
+            }
+        }
+    </style>
+    <script defer src="https://cloud.umami.is/script.js" data-website-id="8c73f64a-6d1f-49c0-98f9-4a176890f479"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>Website Blocker Installed</h1>
+        
+        <p class="instruction">
+            Click the puzzle piece (1) in the top right of your browser. Then, click the little pin (2) next to the extension:
+        </p>
+
+        <div class="screenshot-container">
+            <img 
+                src="pin_guide_1.png" 
+                alt="Browser extension pinning guide showing puzzle piece icon and pin icon" 
+                class="screenshot"
+            >
+        </div>
+
+        <p class="instruction">
+            Open the extension (3) on any page to start using Website Blocker:
+        </p>
+
+        <div class="screenshot-container">
+            <img 
+                src="pin_guide_2.png" 
+                alt="Browser extension opening guide showing extension icon" 
+                class="screenshot"
+            >
+        </div>
+    </div>
+</body>
+</html>
